@@ -12,5 +12,11 @@ results/*/IEEE39*
 /tmp/
 __pycache__/
 *.pyc
-# Du lieu nguon va tai lieu tham khao khong dua len
-/ref/
+# Chi dua len hai file du lieu nguon (RAW, DYR); khong dua len tai lieu tham khao khac
+/ref/*
+!/ref/IEEE39/
+/ref/IEEE39/*
+!/ref/IEEE39/IEEE39+RE_jconto/
+/ref/IEEE39/IEEE39+RE_jconto/*
+!/ref/IEEE39/IEEE39+RE_jconto/IEEE39_v33.raw
+!/ref/IEEE39/IEEE39+RE_jconto/IEEE39.dyr

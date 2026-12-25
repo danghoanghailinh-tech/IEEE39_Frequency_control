@@ -6,16 +6,16 @@ Bài tập lớn môn Tự động hóa hệ thống điện. Mô phỏng lướ
 2. Tăng tải 60 MW tại bus 20, đo $K_f$ trong mô phỏng và so với lý thuyết.
 3. Điều tần thứ cấp (AGC): tính ACE trong Python rồi gửi lệnh đến governor, ở dạng một vùng và bốn vùng.
 
-## Dữ liệu cần tự cung cấp (không kèm theo repo)
+## Dữ liệu đầu vào
 
-Case lưới và dữ liệu động của J. Conto (đây là biến thể của case39 chuẩn, không phải bản chuẩn):
+Case lưới và dữ liệu động của J. Conto (đây là biến thể của case39 chuẩn, không phải bản chuẩn), đã kèm theo repo, giữ nguyên bản gốc:
 
 ```
 ref/IEEE39/IEEE39+RE_jconto/IEEE39_v33.raw
 ref/IEEE39/IEEE39+RE_jconto/IEEE39.dyr
 ```
 
-Hai file này cần đặt đúng đường dẫn trên để `run_study.py` đọc được.
+`run_study.py` đọc hai file này từ đúng đường dẫn trên. Nguồn gốc và giấy phép của hai file thuộc về tác giả J. Conto.
 
 ## Yêu cầu chạy
 
@@ -74,6 +74,6 @@ Chi tiết và giải thích sai lệch: `results/final/Doi_chieu_Kf.md`.
 
 - Case là biến thể của case39 chuẩn (ví dụ G1 phát 720,9 MW thay vì 1000 MW).
 - Tải chỉ phụ thuộc điện áp (50% dòng + 50% tổng dẫn), không phụ thuộc tần số, nên $K'_{pt}=0$.
-- Phân vùng 4 area suy từ hình bài giảng và cấu trúc lưới, chưa được xác nhận; lịch trao đổi là công suất tie-line tại t = 0.
+- Phân vùng 4 area suy từ hình bài giảng và cấu trúc lưới, chưa được xác nhận; lịch trao đổi là công suất tie-line tại t = 0. File RAW có 2 Area và 4 Zone nhưng không trùng với 4 area của bài giảng, nên AGC dùng phân vùng khai báo trong `agc_areas` của `config/study.json`.
 - $\Sigma\Delta P_m$ đo lớn hơn dự đoán từ droop khoảng 0,96%, chưa rõ nguyên nhân.
 - Bộ PI chưa được tối ưu, chưa kiểm tra giới hạn $P_{max}$ từng máy, mới thử một nhiễu (+60 MW).
