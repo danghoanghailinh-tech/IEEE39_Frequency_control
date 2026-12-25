@@ -1,0 +1,30 @@
+{
+  "nominal_frequency_hz": 60.0,
+  "system_base_mva": 100.0,
+  "generator_buses": [30,31,32,33,34,35,36,37,38,39],
+  "frequency_buses": [16,20,39],
+  "integration_step_s": 0.0005,
+  "sample_interval_s": 0.1,
+  "flat_duration_s": 60.0,
+  "primary_duration_s": 120.0,
+  "event_time_s": 10.0,
+  "load_bus": 20,
+  "load_step_mw": 60.0,
+  "gref_test_bus": 38,
+  "gref_test_delta_pu": 0.01,
+  "agc_duration_s": 300.0,
+  "agc_ties": [[5,6],[6,7],[4,14],[2,25],[3,18],[15,16],[16,17]],
+  "agc_areas": [
+    {"buses": [1,2,3,4,5,7,8,9,30,39], "units": [39]},
+    {"buses": [6,10,11,12,13,14,15,31,32], "units": [31,32]},
+    {"buses": [16,19,20,21,22,23,24,33,34,35,36], "units": [33,35]},
+    {"buses": [17,18,25,26,27,28,29,37,38], "units": [38,37]}
+  ],
+  "agc_buses": [38, 39, 33, 35],
+  "agc_ace_period_s": 2.0,
+  "agc_command_period_s": 4.0,
+  "agc_kp": 0.1,
+  "agc_ki": 0.06,
+  "agc_u_limit_mw": 150.0,
+  "agc_rate_mw_per_s": 15.0
+}

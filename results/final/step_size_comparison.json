@@ -1,0 +1,26 @@
+[
+  {
+    "step_s": 0.004,
+    "nadir_sampled_hz": 59.97043133699635,
+    "final_mean_hz": 59.982893624454015,
+    "tail_range_hz": 0.0004099061375626434
+  },
+  {
+    "step_s": 0.002,
+    "nadir_sampled_hz": 59.96788673702416,
+    "final_mean_hz": 59.98288545574372,
+    "tail_range_hz": 1.722193064779276e-05
+  },
+  {
+    "step_s": 0.001,
+    "nadir_sampled_hz": 59.96928843525651,
+    "final_mean_hz": 59.983405425648535,
+    "tail_range_hz": 1.2153685602811493e-05
+  },
+  {
+    "step_s": 0.0005,
+    "nadir_sampled_hz": 59.968901587060515,
+    "final_mean_hz": 59.98321194045103,
+    "tail_range_hz": 1.9556612564031184e-05
+  }
+]

@@ -1,0 +1,16 @@
+# Dau ra nang hoac sinh lai duoc
+*.out
+progress.log
+report.log
+*.sav
+*.snp
+*.zip
+# Ban sao du lieu nguon trong thu muc ket qua
+results/*/IEEE39*
+# Moi truong rieng cua may
+/runtime/
+/tmp/
+__pycache__/
+*.pyc
+# Du lieu nguon va tai lieu tham khao khong dua len
+/ref/
